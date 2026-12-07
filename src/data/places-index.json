@@ -38,7 +38,7 @@
   "seoul-seongbuk": {
    "total": 20,
    "indoor": 15,
-   "free": 8
+   "free": 7
   },
   "seoul-gangbuk": {
    "total": 20,
@@ -51,7 +51,7 @@
    "free": 9
   },
   "seoul-nowon": {
-   "total": 16,
+   "total": 15,
    "indoor": 11,
    "free": 9
   },
@@ -82,7 +82,7 @@
   },
   "seoul-guro": {
    "total": 20,
-   "indoor": 8,
+   "indoor": 9,
    "free": 4
   },
   "seoul-geumcheon": {
@@ -320,8 +320,8 @@
     "phone": "02-990-0220",
     "source": "kidscafe",
     "sourceUrl": "https://data.seoul.go.kr/dataList/OA-21716/S/1/datasetView.do",
-    "lastVerified": "2026-10-30",
-    "parkingNote": "주차공간은 근처 둘리뮤지엄공영주차장(유료)를 이용해 주시고 가급적 대중교통을 이용해주시길 바랍니다. (*주차장 30분당 500원 요금 발생)",
+    "lastVerified": "2026-12-02",
+    "parkingNote": "주차공간은 근처 둘리뮤지엄 외부공영주차장(유료)를 이용해 주시고 가급적 대중교통을 이용해주시길 바랍니다. (*주차장 30분당 500원 요금 발생)",
     "detailSource": "https://umppa.seoul.go.kr/icare/user/kidsCafe/BD_selectKidsCafeList.do"
    },
    {
@@ -501,7 +501,7 @@
     "phone": "02-2152-5890",
     "source": "kidscafe",
     "sourceUrl": "https://data.seoul.go.kr/dataList/OA-21716/S/1/datasetView.do",
-    "lastVerified": "2026-10-27",
+    "lastVerified": "2026-11-24",
     "detailSource": "https://umppa.seoul.go.kr/icare/user/kidsCafe/BD_selectKidsCafeList.do"
    },
    {
@@ -576,8 +576,8 @@
     "sourceUrl": "https://www.data.go.kr/data/15013109/standard.do",
     "lastVerified": "2026-06-19",
     "nearbyParking": {
-     "name": "이동 주택가주차장",
-     "m": 296,
+     "name": "이동 10호 노상",
+     "m": 195,
      "spaces": 10,
      "fee": "무료"
     }
